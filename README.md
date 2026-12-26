@@ -48,7 +48,7 @@ When `dist/` exists, the Express server automatically serves both the API and th
 ## Project Structure
 
 ```
-EduMind-AI/
+EduMind_AI/
 ├── server/
 │   ├── index.js        # Express API routes & production static server
 │   ├── auth.js         # scrypt hashing, session cookies, auth middleware & rate limiter
@@ -63,7 +63,6 @@ EduMind-AI/
 │   ├── pages/          # LandingPage, AuthPage, Dashboard, DoubtSolver, SmartQuiz,
 │   │                   # WeaknessAnalysis, StudyPlanner, MyProgress, ProfilePage
 │   └── styles/index.css
-├── .env.example
 ├── vite.config.js
 └── package.json
 ```
